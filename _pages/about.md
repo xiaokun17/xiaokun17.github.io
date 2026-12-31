@@ -22,9 +22,8 @@ From 2017 to 2022, I held postdoctoral, lecturer, and associate professor positi
 <ul class="interest-list">
   <li><strong>Physics-Based Modeling</strong><span>Fluids, deformations, and multiphase phenomena</span></li>
   <li><strong>Differentiable Methods</strong><span>Differentiable rendering and simulation</span></li>
-  <li><strong>Virtual Reality</strong><span>Surgical simulation and immersive interaction</span></li>
-  <li><strong>Human-Computer Interaction</strong><span>Motion control and haptics</span></li>
-  <li><strong>Industrial Applications</strong><span>Translating simulation technologies into practice</span></li>
+  <li><strong>Virtual Reality and Human-Computer Interaction</strong><span>Surgical simulation, immersive interaction, motion control, and haptics</span></li>
+  <li><strong>Digital Twins and Industrial Applications</strong><span>Translating simulation technologies into practice</span></li>
 </ul>
 
 ## News
